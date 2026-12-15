@@ -1,7 +1,7 @@
 # React Render Memo Demo (Vite + TypeScript)
 
 [![Vercel](https://img.shields.io/badge/Deploy-Vercel-black)](https://react-render-memo-demo.vercel.app)
-![React](https://img.shields.io/badge/React-18-61DAFB)
+![React](https://img.shields.io/badge/React-19-61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF)
 ![Vercel Deploy](https://deploy-badge.vercel.app/vercel/react-render-memo-demo)
@@ -151,7 +151,7 @@ npm run dev
 - React StrictMode is enabled
 - In development, React **intentionally double-renders**
 - This is expected behavior
-- Production builds render only once
+- StrictMode's extra render checks are development-only
 
 This demo is **StrictMode-safe**.
 
